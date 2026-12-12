@@ -54,7 +54,7 @@ En jaune, commencez par faire chaînette de 24 mailles et fermez la pour faire u
 
 * Rg 1: 24 ms (24)
 * Rg 2: 24 ms (24)
-* Rg 3: (3 ch, 1 ms dans la 2e maille de la chaînette 1 mc dans la dèrnière maille de la chaînette, sautez une maille, 1 ms  x 5), 4 ch, 4 ms dans la 2e maille de la chaînette, 1 ms dans la 3e maille de la chaînette, 1 mc dans la dernière maille de la chainette, sautez une maille, 1 ms
+* Rg 3: (3 ch, 1 ms dans la 2e maille de la chaînette 1 mc dans la dèrnière maille de la chaînette, sautez une maille, 1 ms  x 5), 4 ch, 4 ms dans la 2e maille de la chaînette, 1 ms dans la 3e maille de la chaînette, 1 mc dans la dernière maille de la chaînette, sautez une maille, 1 ms
 
 Fermez et arrêtez le travail. Laissez du mou pour l'assemblage
 

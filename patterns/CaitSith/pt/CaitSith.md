@@ -32,8 +32,6 @@ Dificuldade: 3/5
 * 2 pequenos imãs
 * 2 grãos de arroz (Sim, é isso mesmo)
 
-Para os novelos, eu uso o “creative cotton” da marca Rico Design e a agulha da marca Prym
-
 ## RECEITA
 
 ### Coroa
