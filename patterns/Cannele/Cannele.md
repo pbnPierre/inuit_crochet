@@ -7,7 +7,7 @@
 Le Cannelé est une patisserie emblematique française qui vient de Bordeaux
 Vous pouvez les faire vous même en suivant [cette recette](https://la-toque-cuivree.fr/recette/canele-traditionnel/)
 
-N'ayant pas trouve de patron satisfaisant sur Internet j'ai decide de faire le mien et je vous le partage
+N'ayant pas trouvé de patron satisfaisant sur Internet j'ai decidé de faire le mien et de vous le partager
 
 {% include /fr/buymesomeyarn.md %}
 
@@ -17,9 +17,9 @@ Ce patron permet de faire cet amigurumi d'environ 7cm de hauteur
 
 ![Cannelé](/inuit_crochet/media/patterns/cannele/cannele.jpg)
 
-Temps necessaire : 1 heure
+Temps nécessaire : 1 heure
 
-Difficulte: 1/5
+Difficulté: 1/5
 
 {% include /fr/terminologies.md %}
 
