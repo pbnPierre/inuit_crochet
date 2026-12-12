@@ -46,7 +46,7 @@ Fermer et laissez un long fil pour l'assemblage (environ 20cm).
 
 ## Assemblage
 
-Prenez le morceau precedemment crochete
+Prenez le morceau precedemment crocheté
 
 ![assemblage](/inuit_crochet/media/patterns/cannele/assemblage.jpg)
 
