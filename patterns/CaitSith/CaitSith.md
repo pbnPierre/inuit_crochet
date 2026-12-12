@@ -1,4 +1,4 @@
-# Cait Sith FF7 Rebirth
+# Cait Sith
 
 ![Cait Sith Crochet](/inuit_crochet/media/CaitSith.webp)
 
