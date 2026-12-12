@@ -1,4 +1,4 @@
-# Cannelé de Bordeaux
+# Cannelé
 
 ![Cannelé](/inuit_crochet/media/Cannele.jpg)
 
