@@ -9,7 +9,7 @@ As there were no satisfying pattern on the web I made my own and I'm sharing it 
 
 {% include /en/buymesomeyarn.md %}
 
-## Patron Cannele Bordelais
+## Cannelé Pattern
 
 This pattern will describe how to do this Cannelé amigurumi 7 cm high
 

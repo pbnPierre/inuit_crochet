@@ -11,7 +11,7 @@ N'ayant pas trouvé de patron satisfaisant sur Internet j'ai decidé de faire le
 
 {% include /fr/buymesomeyarn.md %}
 
-## Patron Cannele Bordelais
+## Patron Cannelé Bordelais
 
 Ce patron permet de faire cet amigurumi d'environ 7cm de hauteur
 
