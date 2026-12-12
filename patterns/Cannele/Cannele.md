@@ -4,10 +4,10 @@
 
 * English version [here](./en/Cannele.md)
 
-Le Cannelé est une patisserie emblematique française qui vient de Bordeaux
+Le Cannelé est une patisserie emblématique française qui vient de Bordeaux.
 Vous pouvez les faire vous même en suivant [cette recette](https://la-toque-cuivree.fr/recette/canele-traditionnel/)
 
-N'ayant pas trouvé de patron satisfaisant sur Internet j'ai decidé de faire le mien et de vous le partager
+N'ayant pas trouvé de patron satisfaisant sur Internet, j'ai donc decidé de faire le mien et de vous le partager.
 
 {% include /fr/buymesomeyarn.md %}
 
