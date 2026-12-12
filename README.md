@@ -16,16 +16,16 @@ Ceci est mon espace public où je partage des patrons de ma création et tous le
 
 ### Fusées
 
-* [Ariane 5](/patterns/Ariane5/Ariane5.md)
-* [Ariane 6](/patterns/Ariane6/Ariane6.md)
-* [Vega C](/patterns/VegaC/VegaC.md)
-* [Falcon Heavy](/patterns/FalconHeavy/FalconHeavy.md)
+* [Ariane 5](/inuit_crochet/patterns/Ariane5/Ariane5.md)
+* [Ariane 6](/inuit_crochet/patterns/Ariane6/Ariane6.md)
+* [Vega C](/inuit_crochet/patterns/VegaC/VegaC.md)
+* [Falcon Heavy](/inuit_crochet/patterns/FalconHeavy/FalconHeavy.md)
 
 ### Autres
 
-* [Moustache Movember](/patterns/Movember/Moustache.md)
-* [Cait Sith](/patterns/CaitSith/CaitSith.md)
-* [Cannelé](/patterns/Cannele/Cannele.md)
+* [Moustache Movember](/inuit_crochet/patterns/Movember/Moustache.md)
+* [Cait Sith](/inuit_crochet/patterns/CaitSith/CaitSith.md)
+* [Cannelé](/inuit_crochet/patterns/Cannele/Cannele.md)
 
 ## Conseils et fournitures
 
@@ -33,7 +33,7 @@ Ceci est mon espace public où je partage des patrons de ma création et tous le
 
 J'utilise pour la plupart de mes ouvrages des crochets de taille 4, ou 3.5. Mes préféres sont ceux de la marque Prym. Ils sont disponibles dans toutes les boutiques de loisirs créatifs et trouvable facilement sur Internet.
 
-![Crochet prym](/inuit_crochet/media/prym.jpg)
+![Crochet prym](/inuit_crochet/inuit_crochet/media/prym.jpg)
 
 ### Laine
 

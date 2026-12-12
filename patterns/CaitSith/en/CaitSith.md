@@ -1,6 +1,6 @@
 # Cait Sith FF7 Rebirth crochet pattern
 
-This pattern will describe how to do this Ariane 5 rocket replica that is 38cm high with 2 or 4 boosters
+This pattern will describe how to do this cute Cait Sith from FF7 that is nearly 30cm high
 
 ![caitsith](/inuit_crochet/media/patterns/caitsith/caitsith.jpg)
 

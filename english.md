@@ -17,15 +17,16 @@ You'll find an english translation at the bottom of each pages when avalable.
 
 ### Rockets
 
-* [Ariane 5](/patterns/Ariane5/Ariane5.md)
-* [Ariane 6](/patterns/Ariane6/en/Ariane6.md)
-* [Vega C](/patterns/VegaC/en/VegaC.md)
-* [Falcon Heavy](/patterns/FalconHeavy/en/FalconHeavy.md)
+* [Ariane 5](/inuit_crochet/patterns/Ariane5/Ariane5.md)
+* [Ariane 6](/inuit_crochet/patterns/Ariane6/en/Ariane6.md)
+* [Vega C](/inuit_crochet/patterns/VegaC/en/VegaC.md)
+* [Falcon Heavy](/inuit_crochet/patterns/FalconHeavy/en/FalconHeavy.md)
 
 ### Others
 
-* [Moustache Movember](/patterns/Movember/en/Moustache.md)
-* [Cait Sith](/patterns/CaitSith/en/CaitSith.md)
+* [Moustache Movember](/inuit_crochet/patterns/Movember/en/Moustache.md)
+* [Cait Sith](/inuit_crochet/patterns/CaitSith/en/CaitSith.md)
+* [Cannelé](/inuit_crochet/patterns/Cannele/Cannele.md)
 
 ## Advices and supplies
 
@@ -33,7 +34,7 @@ You'll find an english translation at the bottom of each pages when avalable.
 
 For most of my creation I use prym crochets of size 4 or 3.5. They are available on a lot of shops and easilly found on the Internet.
 
-![Crochet prym](/inuit_crochet/media/prym.jpg)
+![Crochet prym](/inuit_crochet/inuit_crochet/media/prym.jpg)
 
 ### Wool
 

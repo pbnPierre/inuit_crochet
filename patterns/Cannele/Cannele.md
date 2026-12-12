@@ -36,12 +36,11 @@ Difficulte: 1/5
 
 En marron, commencez par faire chaînette de 41 mailles
 
-![assemblage](/inuit_crochet/media/patterns/cannele/assemblage.jpg)
-
+![corps](/inuit_crochet/media/patterns/cannele/corps.jpg)
 Formez les rangs en allez et retours sur la chaînette de manière à faire un ouvrage plat.
 
-* Rg 1: 41 ms (41)
-* Rg 2-13: 1 dim, 16 ms (41)
+* Rg 1: 40 ms (40)
+* Rg 2-13: 40 db dans le brin arrière (40)
 
 Fermer et laissez un long fil pour l'assemblage (environ 20cm).
 
@@ -49,7 +48,7 @@ Fermer et laissez un long fil pour l'assemblage (environ 20cm).
 
 Prenez le morceau precedemment crochete
 
-![corps](/inuit_crochet/media/patterns/cannele/corps.jpg)
+![assemblage](/inuit_crochet/media/patterns/cannele/assemblage.jpg)
 
 Ajoutez lui des yeux à 1/3 de la hauteur (ou une hauteur differente si vous le souhaitez)
 

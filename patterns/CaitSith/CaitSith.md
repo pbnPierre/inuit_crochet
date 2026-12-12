@@ -9,8 +9,6 @@ Cait Sith est un personnage emblématique de l'univers de Final Fantasy 7 un de 
 
 Vous trouverez sur cette page le patron de ma création qui s'en insipre.
 
-{% include /fr/buymesomeyarn.md %}
-
 ## Patron Crochet Cait Sith FF7 Rebirth
 
 Ce patron permet de faire cet amigurumi d'environ 30cm de hauteur
@@ -20,6 +18,8 @@ Ce patron permet de faire cet amigurumi d'environ 30cm de hauteur
 Temps nécessaire  : 13 heures
 
 Difficulté: 3/5
+
+{% include /fr/buymesomeyarn.md %}
 
 {% include /fr/terminologies.md %}
 
